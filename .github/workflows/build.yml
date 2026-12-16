@@ -98,7 +98,7 @@ jobs:
           # this workflow.
           permissions_monitoring_config: ${{ vars.ACTIONS_PERMISSIONS_CONFIG }}
       - id: setup-env
-        uses: cisagov/setup-env-github-action@v2
+        uses: cisagov/setup-env-github-action@maintenance/update_tool_versions
       - uses: actions/checkout@v7
       - id: setup-python
         uses: actions/setup-python@v7
