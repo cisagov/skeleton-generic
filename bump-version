@@ -64,7 +64,7 @@ function invalid_option() {
 #######################################
 function bump_version() {
   local temp_version
-  temp_version=$(python -c "import semver; print(semver.parse_version_info('$1').${2})")
+  temp_version=$(python -c "import semver; print(semver.Version.parse('$1').${2})")
   echo "$temp_version"
 }
 
