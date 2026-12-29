@@ -261,3 +261,9 @@ repos:
         files: \.pkr\.hcl
         # Override the name to include mention of Packer
         name: Terraform docs (Packer templates)
+
+  # Renovate hooks
+  - repo: https://github.com/renovatebot/pre-commit-hooks
+    rev: 45.57.3
+    hooks:
+      - id: renovate-config-validator
