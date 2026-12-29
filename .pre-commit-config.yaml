@@ -99,6 +99,7 @@ repos:
       - id: go-test-repo-mod
       # Go Vet
       - id: go-vet-repo-mod
+
   # Nix hooks
   - repo: https://github.com/nix-community/nixpkgs-fmt
     rev: v1.3.0
@@ -260,3 +261,9 @@ repos:
         files: \.pkr\.hcl
         # Override the name to include mention of Packer
         name: Terraform docs (Packer templates)
+
+  # Renovate hooks
+  - repo: https://github.com/renovatebot/pre-commit-hooks
+    rev: 45.57.3
+    hooks:
+      - id: renovate-config-validator
